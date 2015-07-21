@@ -16,7 +16,7 @@
 
 
 
-## How to contribute this list:
+## How to contribute to this list:
 
 ### stone3311's profile picture:
 ```
