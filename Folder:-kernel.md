@@ -1,6 +1,6 @@
 # kernel/
 
-In the kernel folder are the main parts of kernelspace code. Some folders, which will get explained in other pages, are also located in there.
+In the kernel folder are the main parts of kernelspace code. Some folders, which will be explained in other pages, are also located in there.
 
 ## Folders:
 * boot: Bootloader code
