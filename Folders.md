@@ -1,0 +1,5 @@
+# Folders
+
+* kernel/
+* clib/
+* iso/
