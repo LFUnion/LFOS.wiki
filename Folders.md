@@ -2,4 +2,4 @@
 
 * [kernel/](https://github.com/LFUnion/LFOS/wiki/Folder:-kernel)
 * clib/
-* iso/
+* [iso/](https://github.com/LFUnion/LFOS/wiki/Folder:-iso-)
